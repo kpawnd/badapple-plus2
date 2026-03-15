@@ -1,0 +1,20 @@
+# Build output
+build/
+
+# Local binaries/objects
+*.obj
+*.exe
+
+# PlatformIO
+.pio/
+firmware/m5stickc-plus2-diagnostic/.pio/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Media files
+*.mp4
