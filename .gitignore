@@ -12,9 +12,18 @@ firmware/m5stickc-plus2-diagnostic/.pio/
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# Local Python envs
+.venv/
+tools/.venv/
 
 # VS Code
 .vscode/
 
 # Media files
 *.mp4
+
+# Generated asset tool output
+tools/out/
+tools/tmp/
